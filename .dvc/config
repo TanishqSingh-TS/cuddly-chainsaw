@@ -1,0 +1,4 @@
+[core]
+    remote = gcp_remote
+['remote "gcp_remote"']
+    url = gs://mlops_week2_21f3001516

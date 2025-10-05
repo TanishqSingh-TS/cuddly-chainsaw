@@ -1,0 +1,3 @@
+Train Accuracy: 0.965
+Test Accuracy: 0.9607843137254902
+Model Stored Path: ./artifacts/model_20251005_235529
